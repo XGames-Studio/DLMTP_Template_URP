@@ -238,7 +238,7 @@ QualitySettings:
     globalTextureMipmapLimit: 0
     textureMipmapLimitSettings: []
     anisotropicTextures: 2
-    antiAliasing: 4
+    antiAliasing: 0
     softParticles: 0
     softVegetation: 1
     realtimeReflectionProbes: 1
@@ -264,7 +264,7 @@ QualitySettings:
     asyncUploadBufferSize: 16
     asyncUploadPersistentBuffer: 1
     resolutionScalingFixedDPIFactor: 1
-    customRenderPipeline: {fileID: 11400000, guid: 8a20dc64d800d2b40afa978229670a6f,
+    customRenderPipeline: {fileID: 11400000, guid: 404ecb80634c214428beb0e3df43188b,
       type: 2}
     terrainQualityOverrides: 0
     terrainPixelError: 1
